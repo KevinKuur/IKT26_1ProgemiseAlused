@@ -38,6 +38,14 @@
                 }
                 Console.WriteLine();
             }
+            double ümbermööt = 2 * (Math.PI * radius);
+            Console.WriteLine("ringi ümberööt on: " + ümbermööt);
+
+            double pindala = Math.PI * (radius * radius);
+            Console.WriteLine("ringi pindala on: " + pindala);
+            Console.ReadKey();
+
+            //Ringi ümbermööt ja pindala vaja väja arvutada
         }
     }
 }
